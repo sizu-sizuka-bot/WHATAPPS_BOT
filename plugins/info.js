@@ -23,35 +23,53 @@ module.exports = {
           : 'No admins found.';
 
       const infoMessage = `
---------------------------------------------
-𝐍𝐚𝐦𝐞           : 𝐌𝐨𝐡𝐚𝐦𝐦𝐚𝐝 𝐍𝐚𝐲𝐚𝐧
-𝐅𝐚𝐜𝐞𝐛𝐨𝐨𝐤       : 𝐌𝐨𝐡𝐚𝐦𝐦𝐚𝐝 𝐍𝐚𝐲𝐚𝐧
-𝐑𝐞𝐥𝐢𝐠𝐢𝐨𝐧       : 𝐈𝐬𝐥𝐚𝐦
-𝐏𝐞𝐫𝐦𝐚𝐧𝐞𝐧𝐭 𝐀𝐝𝐝𝐫𝐞𝐬𝐬: 𝐓𝐚𝐧𝐠𝐚𝐢𝐥, 𝐃𝐡𝐚𝐤𝐚
-𝐂𝐮𝐫𝐫𝐞𝐧𝐭 𝐀𝐝𝐝𝐫𝐞𝐬𝐬 : 𝐌𝐨𝐲𝐦𝐨𝐧𝐬𝐢𝐧𝐡, 𝐃𝐡𝐚𝐤𝐚 𝐁𝐲𝐩𝐚𝐬𝐬
-𝐆𝐞𝐧𝐝𝐞𝐫       : 𝐌𝐚𝐥𝐞
-𝐀𝐠𝐞           : 𝟏𝟖+
-𝐑𝐞𝐥𝐚𝐭𝐢𝐨𝐧𝐬𝐡𝐢𝐩 : 𝐒𝐢𝐧𝐠𝐥𝐞
-𝐖𝐨𝐫𝐤         : 𝐒𝐭𝐮𝐝𝐞𝐧𝐭
-𝐆𝐦𝐚𝐢𝐥       : mohammadnayan447@gmail.com
-𝐖𝐡𝐚𝐭𝐬𝐀𝐩𝐩   : wa.me/+8801615298449
-𝐓𝐞𝐥𝐞𝐠𝐫𝐚𝐦     : t.me/MOHAMMADNAYAN
-𝐅𝐚𝐜𝐞𝐛𝐨𝐨𝐤 𝐋𝐢𝐧𝐤: https://www.facebook.com/www.xnxx.com169
+╔═══━━━─ • ─━━━═══╗
+    ✨ 𝗢𝗪𝗡𝗘𝗥 𝗜𝗡𝗙𝗢 ✨
+╚═══━━━─ • ─━━━═══╝
 
---------------------------------------------
+👑 𝗢𝗪𝗡𝗘𝗥        : 𝗙𝗔𝗥𝗛𝗔𝗡 𝗞𝗛𝗔𝗡
+🤖 𝗕𝗢𝗧 𝗡𝗔𝗠𝗘     : 𝗦𝗜𝗭𝗨𝗞𝗔
+☪️ 𝗥𝗘𝗟𝗜𝗚𝗜𝗢𝗡     : 𝗜𝗦𝗟𝗔𝗠
+🎂 𝗔𝗚𝗘          : 𝟮𝟬
+🚹 𝗚𝗘𝗡𝗗𝗘𝗥       : 𝗠𝗔𝗟𝗘
+━━━━━━━━━━━━━━━━━━
+📱 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣 :
+🔗 wa.me/+8801934640061
+
+🏠 𝗔𝗗𝗗𝗥𝗘𝗦𝗦 :
+📍 𝗖𝗵𝘂𝗮𝗱𝗮𝗻𝗴𝗮, 𝗕𝗮𝗻𝗴𝗹𝗮𝗱𝗲𝘀𝗵
+
+💞 𝗥𝗘𝗟𝗔𝗧𝗜𝗢𝗡𝗦𝗛𝗜𝗣 :
+💚 𝗦𝗶𝗻𝗴𝗹𝗲
+
+💼 𝗪𝗢𝗥𝗞 :
+🧑‍🔧 𝗝𝗼𝗯
+━━━━━━━━━━━━━━━━━━
+😽 𝗦𝗧𝗔𝗧𝗨𝗦 😽
+
+➤ আমি ভদ্র, বেয়াদব দুটোই..! 🥱✌️
+
+➤ তুমি যেটা 𝗗𝗲𝘀𝗲𝗿𝘃𝗲 করো,
+   আমি সেটাই দেখাবো..! 😎🔥
 \`\`\`
-🖥️ Server Info:
-• Platform       : ${os.platform()}
-• CPU            : ${os.cpus()[0].model}
-• Node.js Version: ${process.version}
-• Uptime         : ${uptime}
-• Total Memory   : ${(os.totalmem() / (1024 ** 3)).toFixed(2)} GB
-• Free Memory    : ${(os.freemem() / (1024 ** 3)).toFixed(2)} GB
+━━━━━━━━━━━━━━━━━━
+🤖 𝗦𝗜𝗭𝗨𝗞𝗔 𝗕𝗢𝗧 𝗦𝗬𝗦𝗧𝗘𝗠
+
+🖥️ 𝗣𝗹𝗮𝘁𝗳𝗼𝗿𝗺     : ${os.platform()}
+⚙️ 𝗖𝗣𝗨          : ${os.cpus()[0].model}
+🟢 𝗡𝗼𝗱𝗲.𝗷𝘀      : ${process.version}
+⏰ 𝗨𝗽𝘁𝗶𝗺𝗲       : ${uptime}
+💾 𝗧𝗼𝘁𝗮𝗹 𝗠𝗲𝗺𝗼𝗿𝘆 : ${(os.totalmem() / (1024 ** 3)).toFixed(2)} 𝗚𝗕
+📊 𝗙𝗿𝗲𝗲 𝗠𝗲𝗺𝗼𝗿𝘆  : ${(os.freemem() / (1024 ** 3)).toFixed(2)} 𝗚𝗕
+━━━━━━━━━━━━━━━━━━
+💖 𝗧𝗵𝗮𝗻𝗸𝘀 𝗙𝗼𝗿 𝗨𝘀𝗶𝗻𝗴 💖
+      🌸 𝗦𝗜𝗭𝗨𝗞𝗔 𝗕𝗢𝗧 🌸
+━━━━━━━━━━━━━━━━━━
 \`\`\``;
 
       await api.sendMessage(
             event.threadId,
-            { image: { url: "https://i.postimg.cc/2y9bTqv6/retouch-2025071913433217.jpg" }, caption: infoMessage || '' },
+            { image: { url: "https://i.imgur.com/vWIuNpc.jpeg" }, caption: infoMessage || '' },
             { quoted: event.message }
           );;
     } catch (error) {
